@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greeting App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <canvas id="fxCanvas" aria-hidden="true"></canvas>
+
+    <main class="page">
+      <section class="card" role="region" aria-label="Greeting">
+        <h1 class="title">Enter Your Name</h1>
+
+        <div class="field">
+          <label class="sr-only" for="nameInput">Enter Your Name</label>
+          <input
+            id="nameInput"
+            class="input"
+            type="text"
+            autocomplete="name"
+            placeholder="Type your name here"
+            inputmode="text"
+          />
+        </div>
+
+        <button id="greetBtn" class="btn" type="button">Greet</button>
+
+        <div id="output" class="output" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
